@@ -252,11 +252,11 @@ No moves yet — make the first move in game #1! -->
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mothilal-M&theme=tokyonight&exclude={exclude}" width="33%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mothilal-M&theme=tokyonight&utcOffset=+5" width="33%"><br> -->
 </div>
 
-<div align="center">
+<!-- <div align="center">
 
 [![Mothilal's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Mothilal-M&theme=tokyo-night&bg_color=0D1117&color=00F7FF&line=00F7FF&point=FFFFFF&area=true&hide_border=false)](https://github.com/Mothilal-M)
 
-</div>
+</div> -->
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mothilal-M&theme=tokyonight" width="100%" />
