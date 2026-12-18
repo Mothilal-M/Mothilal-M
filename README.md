@@ -204,6 +204,16 @@ me = SoftwareEngineer()
     <a href="https://www.instagram.com/mothilalzzh_sphinx_007"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 </div>
+
+### What I'm building
+
+- **[10xGraph](https://github.com/10xGraph/10xGraph)**: maintainer of an open-source, self-hosted framework that serves Python AI agents behind an API (REST, SSE, WebSocket, realtime audio) · [10xgraph.com](https://10xgraph.com)
+- **[AudioCall](https://github.com/Mothilal-M/audiocall)**: real-time AI phone agent that bridges Twilio Media Streams to the Gemini Live API
+- **[Virtual Try-On](https://triguna.10xscale.ai)**: AI fashion try-on with face detection and real-time overlay, built on 10xGraph agents
+- **[Typesense UI](https://github.com/Mothilal-M/typesense-ui)**: open-source dashboard for managing Typesense clusters · [typesense.mothilal.dev](https://typesense.mothilal.dev)
+
+**Stack:** Python · FastAPI · LangGraph · RAG · PostgreSQL · Redis · RabbitMQ · GCP · Docker · Kubernetes
+
 <!--CHESS:START-->
 <!-- <div align="center">
 
