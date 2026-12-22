@@ -175,7 +175,7 @@ me = SoftwareEngineer()
 <!-- the same year as a city: one isometric tower per day, height = contributions,
      builds itself on load (also regenerated daily by the workflow) -->
 
-<h3><code>mothilal@github ~ $ ./skyline.sh --build</code></h3>
+<!-- <h3><code>mothilal@github ~ $ ./skyline.sh --build</code></h3> -->
 
 <img src="./assets/contrib-skyline.svg" width="860" alt="Mothilal's contribution skyline — one tower per day, auto-refreshed daily" />
 
