@@ -5,7 +5,7 @@
 </a>
 -->
 
-<div align="center">
+<!-- <div align="center"> -->
 
 <!-- hero: monochrome ASCII portrait (types in) beside the extruded 3D ASCII
      wordmark (wipes in left-to-right, then rocks on its vertical axis).
@@ -14,7 +14,7 @@
      wordmark: python scripts/make_wordmark_svg.py --mode rock
      how it all works: docs/profile-art.md -->
 
-<h3><code>mothilal@github ~ $ whoami</code></h3>
+<!-- <h3><code>mothilal@github ~ $ whoami</code></h3>
 
 <table>
 <tr>
@@ -23,7 +23,7 @@
 </tr>
 </table>
 
-</div>
+</div> -->
 
 <!-- <p align="center">
 <a href="https://github.com/Mothilal-M">
